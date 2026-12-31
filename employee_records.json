@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Esther",
+        "department": "Data",
+        "salary": 45000
+    },
+    {
+        "name": "Mary",
+        "department": "IT",
+        "salary": 42000
+    },
+    {
+        "name": "John",
+        "department": "Finance",
+        "salary": 50000
+    },
+    {
+        "name": "Grace",
+        "department": "Data",
+        "salary": 42000
+    },
+    {
+        "name": "Peter",
+        "department": "IT",
+        "salary": 55000
+    }
+]
