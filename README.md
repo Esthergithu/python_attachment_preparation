@@ -63,6 +63,17 @@ Built an Employee Records Manager integrating:
 - JSON file creation and reading
 - Updating employee records
 
+### Day 8: NumPy
+
+- Introduction to NumPy and array creation.
+- One-dimensional and two-dimensional arrays.
+- Array dimensions, shape and size.
+- Array indexing and slicing.
+- Vectorised mathematical operations.
+- Statistical calculations using NumPy.
+- Working with rows and columns using the `axis` parameter.
+- Practical NumPy exercises and assessment.
+
 ## Project Structure
 
 ```text
