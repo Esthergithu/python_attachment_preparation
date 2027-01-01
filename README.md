@@ -75,6 +75,7 @@ Built an Employee Records Manager integrating:
 - Practical NumPy exercises and assessment.
 
 ## Project Structure
+## Project Structure
 
 ```text
 Python_Attachment_Preparation/
@@ -86,15 +87,14 @@ Python_Attachment_Preparation/
 │   ├── day4_comprehensions.py
 │   ├── day5_exception_handling.py
 │   ├── day6_file_handling.py
-│   └── day7_practical_assessment.py
+│   ├── day7_practical_assessment.py
+│   └── day8_numpy.py
 │
-├── employee_records.json
-├── employees.csv
-├── student.json
-├── student.txt
+├── projects/
 │
-└── README.md
+└── notes/
 ```
+
 
 ## Technologies and Tools
 
